@@ -1,0 +1,14 @@
+C:\Users\ps4eg\source\repos\Lesson2_HomeWork\Lesson2_HomeWork\bin\Debug\net8.0\Lesson2_HomeWork.exe
+C:\Users\ps4eg\source\repos\Lesson2_HomeWork\Lesson2_HomeWork\bin\Debug\net8.0\Lesson2_HomeWork.deps.json
+C:\Users\ps4eg\source\repos\Lesson2_HomeWork\Lesson2_HomeWork\bin\Debug\net8.0\Lesson2_HomeWork.runtimeconfig.json
+C:\Users\ps4eg\source\repos\Lesson2_HomeWork\Lesson2_HomeWork\bin\Debug\net8.0\Lesson2_HomeWork.dll
+C:\Users\ps4eg\source\repos\Lesson2_HomeWork\Lesson2_HomeWork\bin\Debug\net8.0\Lesson2_HomeWork.pdb
+C:\Users\ps4eg\source\repos\Lesson2_HomeWork\Lesson2_HomeWork\obj\Debug\net8.0\Lesson2_HomeWork.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ps4eg\source\repos\Lesson2_HomeWork\Lesson2_HomeWork\obj\Debug\net8.0\Lesson2_HomeWork.AssemblyInfoInputs.cache
+C:\Users\ps4eg\source\repos\Lesson2_HomeWork\Lesson2_HomeWork\obj\Debug\net8.0\Lesson2_HomeWork.AssemblyInfo.cs
+C:\Users\ps4eg\source\repos\Lesson2_HomeWork\Lesson2_HomeWork\obj\Debug\net8.0\Lesson2_HomeWork.csproj.CoreCompileInputs.cache
+C:\Users\ps4eg\source\repos\Lesson2_HomeWork\Lesson2_HomeWork\obj\Debug\net8.0\Lesson2_HomeWork.dll
+C:\Users\ps4eg\source\repos\Lesson2_HomeWork\Lesson2_HomeWork\obj\Debug\net8.0\refint\Lesson2_HomeWork.dll
+C:\Users\ps4eg\source\repos\Lesson2_HomeWork\Lesson2_HomeWork\obj\Debug\net8.0\Lesson2_HomeWork.pdb
+C:\Users\ps4eg\source\repos\Lesson2_HomeWork\Lesson2_HomeWork\obj\Debug\net8.0\Lesson2_HomeWork.genruntimeconfig.cache
+C:\Users\ps4eg\source\repos\Lesson2_HomeWork\Lesson2_HomeWork\obj\Debug\net8.0\ref\Lesson2_HomeWork.dll
